@@ -1,0 +1,144 @@
+{
+  "firearm_specifications": [
+    {
+      "model": "AK-103",
+      "caliber": "7.62x39mm",
+      "magazine_capacity": 30,
+      "manufacturer": "Kalashnikov Concern (Russia)",
+      "year_of_introduction": 2001,
+      "primary_sighting_system": "Iron sights + Side rail for optics",
+      "fire_modes": "Semi-auto, Full-auto",
+      "muzzle_velocity_ms": 715
+    },
+    {
+      "model": "AK-47 (Type 3)",
+      "caliber": "7.62x39mm",
+      "magazine_capacity": 30,
+      "manufacturer": "Izhmash (Soviet Union)",
+      "year_of_introduction": 1954,
+      "primary_sighting_system": "Adjustable Iron Sights",
+      "fire_modes": "Semi-auto, Full-auto",
+      "muzzle_velocity_ms": 715
+    },
+    {
+      "model": "AK-74",
+      "caliber": "5.45x39mm",
+      "magazine_capacity": 30,
+      "manufacturer": "Izhmash (Soviet Union)",
+      "year_of_introduction": 1974,
+      "primary_sighting_system": "Adjustable Iron Sights",
+      "fire_modes": "Semi-auto, Full-auto",
+      "muzzle_velocity_ms": 900
+    },
+    {
+      "model": "Barrett M82A1",
+      "caliber": ".50 BMG",
+      "magazine_capacity": 10,
+      "manufacturer": "Barrett Firearms (USA)",
+      "year_of_introduction": 1982,
+      "primary_sighting_system": "Telescopic Optic (typically 10x)",
+      "fire_modes": "Semi-auto",
+      "muzzle_velocity_ms": 853
+    },
+    {
+      "model": "Dragunov SVD",
+      "caliber": "7.62x54mmR",
+      "magazine_capacity": 10,
+      "manufacturer": "Izhmash (Soviet Union)",
+      "year_of_introduction": 1963,
+      "primary_sighting_system": "PSO-1 Telescopic Sight",
+      "fire_modes": "Semi-auto",
+      "muzzle_velocity_ms": 830
+    },
+    {
+      "model": "FN SCAR-L (Mk 16)",
+      "caliber": "5.56x45mm NATO",
+      "magazine_capacity": 30,
+      "manufacturer": "FN Herstal (Belgium)",
+      "year_of_introduction": 2004,
+      "primary_sighting_system": "Picatinny Rail (Iron/Optics)",
+      "fire_modes": "Semi-auto, Full-auto",
+      "muzzle_velocity_ms": 870
+    },
+    {
+      "model": "H&K G36 (G36K)",
+      "caliber": "5.56x45mm NATO",
+      "magazine_capacity": 30,
+      "manufacturer": "Heckler & Koch (Germany)",
+      "year_of_introduction": 1997,
+      "primary_sighting_system": "Dual Combat Sights (Reflex/Telescopic)",
+      "fire_modes": "Semi-auto, Full-auto",
+      "muzzle_velocity_ms": 850
+    },
+    {
+      "model": "HK G3 (A3)",
+      "caliber": "7.62x51mm NATO",
+      "magazine_capacity": 20,
+      "manufacturer": "Heckler & Koch (Germany)",
+      "year_of_introduction": 1959,
+      "primary_sighting_system": "Rotary Diopter Iron Sights",
+      "fire_modes": "Semi-auto, Full-auto",
+      "muzzle_velocity_ms": 800
+    },
+    {
+      "model": "HK416 (A5 14.5)",
+      "caliber": "5.56x45mm NATO",
+      "magazine_capacity": 30,
+      "manufacturer": "Heckler & Koch (Germany)",
+      "year_of_introduction": 2012,
+      "primary_sighting_system": "Picatinny Rail (Foldable Iron Sights)",
+      "fire_modes": "Semi-auto, Full-auto",
+      "muzzle_velocity_ms": 882
+    },
+    {
+      "model": "L96A1 (AW)",
+      "caliber": "7.62x51mm NATO",
+      "magazine_capacity": 10,
+      "manufacturer": "Accuracy International (UK)",
+      "year_of_introduction": 1982,
+      "primary_sighting_system": "PM 6x42 Telescopic Sight",
+      "fire_modes": "Bolt-action",
+      "muzzle_velocity_ms": 850
+    },
+    {
+      "model": "M14",
+      "caliber": "7.62x51mm NATO",
+      "magazine_capacity": 20,
+      "manufacturer": "Springfield Armory (USA)",
+      "year_of_introduction": 1959,
+      "primary_sighting_system": "Adjustable Iron Sights",
+      "fire_modes": "Semi-auto (Select-fire capable)",
+      "muzzle_velocity_ms": 853
+    },
+    {
+      "model": "M16A4",
+      "caliber": "5.56x45mm NATO",
+      "magazine_capacity": 30,
+      "manufacturer": "Colt / FN (USA)",
+      "year_of_introduction": 1998,
+      "primary_sighting_system": "Picatinny Rail (Iron/ACOG)",
+      "fire_modes": "Semi-auto, 3-round Burst",
+      "muzzle_velocity_ms": 948
+    },
+    {
+      "model": "Remington 700",
+      "caliber": "7.62x51mm NATO",
+      "magazine_capacity": 4,
+      "manufacturer": "Remington Arms (USA)",
+      "year_of_introduction": 1962,
+      "primary_sighting_system": "Telescopic Scope (No standard irons)",
+      "fire_modes": "Bolt-action",
+      "muzzle_velocity_ms": 850
+    },
+    {
+      "model": "SIG SG 542",
+      "caliber": "7.62x51mm NATO",
+      "magazine_capacity": 20,
+      "manufacturer": "SIG (Switzerland)",
+      "year_of_introduction": 1977,
+      "primary_sighting_system": "Adjustable Diopter Iron Sights",
+      "fire_modes": "Semi-auto, Full-auto",
+      "muzzle_velocity_ms": 820
+    }
+  ]
+}
