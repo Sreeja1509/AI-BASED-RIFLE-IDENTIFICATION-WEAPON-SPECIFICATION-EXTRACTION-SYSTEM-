@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 14
+names: ['AK-103', 'AK-47 -Type 3-', 'AK-74', 'Barrett M82A1', 'Dragunov SVD', 'FN SCAR-L-Mk 16-', 'H-K G36 -G36K-', 'HK G3 -A3-', 'HK416 -A5 14.5-', 'L96A1 -AW-', 'M14', 'M16A4', 'Remington 700', 'SIG SG 542']
+
+roboflow:
+  workspace: sreeja-uwl8d
+  project: rsy
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sreeja-uwl8d/rsy/dataset/3
